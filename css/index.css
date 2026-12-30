@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Baloo 2", Tahoma, Verdana;
+  letter-spacing: -2px;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #f1f1f1;
+  --text-color: #212121;
+  --overlay-bg: #00000091;
+  --text-on-Black: #f1f1f1;
+  --card-bg:#f8f8f8;
+  --create-Acc-btn:#596D48;
+  --input-border:#E5E7EB;
+  --wrong-input:red;
+  --focus-input:blue;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.container {
+  display: flex;
+}
+.left {
+  height: 100vh;
+  width: 40%;
+
+  position: relative;
+}
+
+#signupImg {
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  top: 200px;
+  width: 100%;
+  height: 200px;
+  background-color: var(--overlay-bg);
+  color: var(--text-on-Black);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.overlay > img {
+  width: 100px;
+}
+
+.overlay > h2 {
+  font-size: 8rem;
+  font-family: "Norse";
+  font-weight: bold;
+}
+
+.footer {
+  width: 100%;
+
+  position: absolute;
+  bottom: 20px;
+  color: var(--text-on-Black);
+  letter-spacing: -1px;
+  text-align: center;
+}
+
+.section-heading{
+    padding: 3rem;
+    font-size: 1.8rem;
+}
+.right{
+  height: 100vh;
+  width: 60%;
+  letter-spacing: -0.5px;
+  line-height:2rem;
+  font-size: 1.8rem;
+  font-weight:500;
+}
+
+.form-section{
+  padding: 3rem;
+  width: 100%;
+  background-color: var(--card-bg);
+  box-shadow: 0 0px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 4rem;
+
+}
+form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:2rem;
+}
+.leftInput,
+.rightInput{
+  margin-top: 2rem;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  font-weight: 200;
+}
+
+.leftInput > div,
+.rightInput > div{
+  display: flex;
+  flex-direction: column;
+}
+
+input{
+  letter-spacing: normal;
+  width: 80%;
+  height: 2rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  outline: none;
+  border: 2px solid var(--input-border);
+}
+input:user-invalid{
+  border: 2px solid var(--wrong-input);
+
+}
+
+input:focus{
+  border: 2px solid var(--focus-input);
+  box-shadow: 0 1px 3px var(--overlay-bg);
+
+}
+
+#createAccBtn{
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  background-color:var(--create-Acc-btn) ;
+  margin-left: 3rem ;
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  color: var(--text-on-Black);
+  letter-spacing:-0.5px;
+  outline: none;
+  border: none;
+}
+
+.logInLink{
+  margin-top: 2rem;
+  margin-left: 3rem;
+  font-size: 1.5rem;
+}
+
+.logInLink > a{
+  color: var(--create-Acc-btn);
+  text-decoration: none;
+}
